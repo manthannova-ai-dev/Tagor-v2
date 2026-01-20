@@ -1,0 +1,12 @@
+{
+  "appId": "com.tagor.app",
+  "appName": "TagorV2",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "allowNavigation": [
+      "192.168.1.25"
+    ],
+    "cleartext": true
+  }
+}
